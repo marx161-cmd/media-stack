@@ -1,0 +1,8 @@
+[
+    {
+        "library_name": "ffmpeg-8.0",
+        "build_dir": "/tmp/ffmpeg",
+        "download_url": "https://ffmpeg.org/releases/ffmpeg-8.0.tar.bz2",
+        "tarball_name": "ffmpeg-8.0.tar.bz2"
+    }
+]

@@ -1,0 +1,15 @@
+/opt/
+/build/
+/dist/
+/tmp/
+*.rpm
+*.src.rpm
+*.tar.gz
+*.tar.xz
+*.deb
+*.log
+*.so
+*.so.*
+docs/baselines/latest/
+integrations/max-stack/logs/
+integrations/max-stack/src/
